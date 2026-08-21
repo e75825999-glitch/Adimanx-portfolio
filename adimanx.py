@@ -72,6 +72,7 @@ def init_db():
 def now():
     return datetime.now().strftime("%Y/%m/%d %H:%M")
 
+init_db()
 
 def all_rows(table):
     con = db()
